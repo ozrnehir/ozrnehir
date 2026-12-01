@@ -30,49 +30,30 @@
 <td width="50%" valign="top">
 <b>Frontend</b><br><br>
 <img src="https://skillicons.dev/icons?i=react,html,css" alt="React, HTML, CSS"><br>
-<img alt="React Native" src="https://img.shields.io/badge/React_Native-242938?style=flat-square&logo=react&logoColor=61DAFB">
+<img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
 </td>
 </tr>
 <tr>
-<td valign="top">
-<b>Backend</b><br><br>
-<img alt="OOP" src="https://img.shields.io/badge/OOP-242938?style=flat-square">
-<img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-242938?style=flat-square">
-<img alt="Data Structures" src="https://img.shields.io/badge/Data_Structures-242938?style=flat-square">
-<img alt="Algorithms" src="https://img.shields.io/badge/Algorithms-242938?style=flat-square">
-<img alt="Exception Handling" src="https://img.shields.io/badge/Exception_Handling-242938?style=flat-square">
-</td>
 <td valign="top">
 <b>Databases</b><br><br>
-<img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL"><br>
-<img alt="SQL" src="https://img.shields.io/badge/SQL-242938?style=flat-square">
-<img alt="Database Design" src="https://img.shields.io/badge/Database_Design-242938?style=flat-square">
+<img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL">
 </td>
-</tr>
-<tr>
 <td valign="top">
 <b>AI & Machine Learning</b><br><br>
-<img alt="RAG" src="https://img.shields.io/badge/RAG-242938?style=flat-square">
-<img alt="LLMs" src="https://img.shields.io/badge/LLMs-242938?style=flat-square">
-<img alt="Embeddings" src="https://img.shields.io/badge/Embeddings-242938?style=flat-square">
-<img alt="Semantic Search" src="https://img.shields.io/badge/Semantic_Search-242938?style=flat-square">
-<img alt="Prompt Engineering" src="https://img.shields.io/badge/Prompt_Engineering-242938?style=flat-square">
-<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-242938?style=flat-square">
-<img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-242938?style=flat-square">
-<img alt="Ollama" src="https://img.shields.io/badge/Ollama-242938?style=flat-square">
-</td>
-<td valign="top">
-<b>Big Data & Analytics</b><br><br>
-<img alt="Hadoop" src="https://img.shields.io/badge/Hadoop-242938?style=flat-square">
-<img alt="MapReduce" src="https://img.shields.io/badge/MapReduce-242938?style=flat-square">
-<img alt="Data Visualization" src="https://img.shields.io/badge/Data_Visualization-242938?style=flat-square">
+<img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow"><br>
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+<img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white">
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td valign="top">
+<b>Big Data</b><br><br>
+<img alt="Hadoop" src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black">
+</td>
+<td valign="top">
 <b>Tools</b><br><br>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,androidstudio" alt="Git, GitHub, VS Code, Eclipse, Android Studio"><br>
-<img alt="Xcode" src="https://img.shields.io/badge/Xcode-242938?style=flat-square&logo=xcode&logoColor=147EFB">
+<img alt="Xcode" src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white">
 </td>
 </tr>
 </table>
