@@ -1,18 +1,19 @@
 <h1 align="center">Hi 👋, I'm Elif Nehir Özer</h1>
-<h3 align="center">Software Engineering Student | Future Full-Stack Developer 🚀</h3>
+<h3 align="center">Software Engineering student in Berlin · looking for an internship</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Building+clean+and+scalable+apps;Learning+Full+Stack+Development;Always+improving+my+skills&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=I+like+small+apps+people+can+actually+use;Salon+bookings,+food+orders,+splitting+the+bill;Looking+for+a+software+engineering+internship&center=true&width=560&height=45">
 </p>
 
 ---
 
 ### 👩‍💻 About Me
 
-- 🎓 Software Engineering student in Potsdam/Berlin  
-- 💻 Passionate about building clean, scalable and user-friendly applications  
-- 🚀 Currently learning Full Stack Development  
-- 🌱 Exploring backend systems, APIs, and modern technologies  
+- 🎓 Software engineering student in Potsdam/Berlin
+- 💼 Actively looking for a software engineering internship
+- 💻 I like turning everyday problems into small working apps — booking a salon appointment, ordering food, splitting a bill with roommates
+- 🧩 On the web I use React and plain JavaScript. In coursework I write Java and C++: OOP, files, threads, and small desktop apps
+- 🌱 Still getting better at backend, APIs, and keeping a project simple enough to finish
 - 📫 Reach me at: elifnehirozer6@gmail.com
 
 ---
@@ -20,7 +21,7 @@
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,cpp,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,java,cpp,py,git,github" />
 </p>
 
 ---
@@ -33,31 +34,32 @@
 </p>
 
 ---
+
 ## 🚀 Featured Projects
 
-- 📅 Appointment Booking System
-  React-based appointment scheduling application with appointment management and responsive UI
+- 🏛️ [Roman Empire RAG](https://github.com/ozrnehir/roman-empire-rag)
+  Group project. A local question-answering system: chunk the text, embed it with MiniLM, store it in ChromaDB, and answer with Ollama. CLI and Streamlit, plus a comparison of answers with and without retrieval
 
-- 🎮 War Card Game (Java Swing)
-  Desktop card game featuring GUI, game-state persistence, and object-oriented design principles
+- 🖼️ [Vision AI Image Classifier](https://github.com/ozrnehir/vision-ai-image-classifier)
+  Trains a MobileNet model on cats, dogs, and an "other" class from CIFAR, then a Streamlit app that classifies an uploaded image and shows the top ImageNet scores
 
-- 🚚 Logistics Management System (Java)
-  Transportation management system with truck allocation, route calculations, and cost optimization
+- 📅 [Bellezza Studio](https://github.com/ozrnehir/appointment-booking-system)
+  Salon booking app in React and Vite. Accounts, specialist schedules, and a check that blocks two bookings in the same slot
 
 ---
 
 ### 🌟 Goals
 
-- 🔧 Improve backend & API development skills  
-- 🌍 Build real-world web applications  
-- 💼 Get a software engineering internship  
+- 🔧 Get more comfortable with backend and APIs
+- 🌍 Keep building apps that solve a small, real problem
+- 💼 Start a software engineering internship
 
 ---
 
 ### 📫 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/elif-nehir-özer-53207b405/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BUufXQkZbQiSdXGn82Wk9ew%3D%3D" target="_blank">
+  <a href="https://www.linkedin.com/in/elif-nehir-özer-53207b405/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
   </a>
 </p>
@@ -66,4 +68,4 @@
 
 <p align="center">
   💬 <i>"Code. Learn. Build. Repeat."</i> 🚀
-
+</p>
