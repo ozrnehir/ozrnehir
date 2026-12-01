@@ -1,48 +1,83 @@
-<h1 align="center">Elif Nehir Özer</h1>
+<h1 align="center">Hi 👋, I'm Elif Nehir Özer</h1>
+<h3 align="center">Software Engineering student in Berlin · looking for an internship</h3>
+
 <p align="center">
-  Software engineering student in Potsdam/Berlin<br>
-  Looking for an internship
+  <img src="https://readme-typing-svg.demolab.com/?lines=I+like+small+apps+people+can+actually+use;Salon+bookings,+games,+and+coursework;Looking+for+a+software+engineering+internship&center=true&width=560&height=45" alt="Typing intro">
 </p>
 
 ---
 
-I study software engineering, and I like getting a small program to the point where someone can actually open it.
+### 👩‍💻 About Me
 
-A salon where you book a specialist. A card game you can save and come back to. A shipment calculator that says how many trucks you need and what the trip costs. A page where roommates split the utility bill.
-
-On the web I use React and JavaScript. In coursework I write Java and C++: classes, files, threads, and small desktop apps. I want to get better at backend and APIs, and I am looking for a software engineering internship.
-
-📫 elifnehirozer6@gmail.com · [LinkedIn](https://www.linkedin.com/in/elif-nehir-özer-53207b405/)
+- 🎓 Software engineering student in Potsdam/Berlin
+- 💼 Actively looking for a software engineering internship
+- 💻 I like turning everyday problems into small working apps — booking a salon appointment, ordering food, splitting a bill with roommates
+- 🧩 On the web I use React and plain JavaScript. In coursework I write Java and C++: OOP, files, threads, and small desktop apps
+- 🌱 Still getting better at backend, APIs, and keeping a project simple enough to finish
+- 📫 Reach me at: elifnehirozer6@gmail.com
 
 ---
 
-## Projects
+### 🛠️ Tech Stack
 
-### [Bellezza Studio](https://github.com/ozrnehir/appointment-booking-system)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,java,cpp,py,git,github" alt="Tech stack">
+</p>
 
-A beauty salon booking app in React and Vite. You make an account, choose a specialist and a time, and the app blocks a second booking in a slot that is already taken.
+---
 
-### [War Card Game](https://github.com/ozrnehir/war-card-game)
+### 📊 GitHub Stats
 
-A Java Swing card game. The window is separate from the rules: deck, players, game, and save/load each live in their own class.
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ozrnehir&theme=tokyonight" alt="Contributions over the year">
+</p>
 
-### [Shipping Logistics](https://github.com/ozrnehir/shipping-logistics-system)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ozrnehir&theme=tokyonight" alt="Languages by commit">
+</p>
 
-A Java program for moving liquid and gas between cities. It works out the volume, how many trucks to send, the distance, and the cost.
+---
 
-### [Roommate Bill Splitter](https://github.com/ozrnehir/roommate-bill-splitter)
+## 🚀 Featured Projects
 
-A small web app so roommates can split shared utility bills.
+- 📅 [Bellezza Studio](https://github.com/ozrnehir/appointment-booking-system)
+  Salon booking app in React and Vite. Accounts, specialist schedules, and a check that blocks two bookings in the same slot
+
+- 🏛️ [Roman Empire RAG](https://github.com/ozrnehir/roman-empire-rag)
+  Group project. A local question-answering app about the Roman Empire: it finds the relevant passages and answers from those, with a terminal, a Streamlit page, and a with/without comparison
+
+- 🖼️ [Vision AI Image Classifier](https://github.com/ozrnehir/vision-ai-image-classifier)
+  Upload a photo and the app says cat, dog, or something else. A separate script trains that three-way model
+
+- 🎮 [War Card Game](https://github.com/ozrnehir/war-card-game)
+  Java Swing card game. The window is separate from the rules, and you can save a game and come back to it
+
+- 🚚 [Shipping Logistics](https://github.com/ozrnehir/shipping-logistics-system)
+  Java program for moving liquid and gas between cities. It works out volume, how many trucks to send, the distance, and the cost
+
+- 🏠 [Roommate Bill Splitter](https://github.com/ozrnehir/roommate-bill-splitter)
+  A small web app so roommates can split shared utility bills
+
+---
+
+### 🌟 Goals
+
+- 🔧 Get more comfortable with backend and APIs
+- 🌍 Keep building apps that solve a small, real problem
+- 💼 Start a software engineering internship
+
+---
+
+### 📫 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/elif-nehir-özer-53207b405/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,java,cpp,git,github" />
+  💬 <i>"Code. Learn. Build. Repeat."</i> 🚀
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ozrnehir&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozrnehir&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
-</p>
-
-<p align="center"><i>Code. Learn. Build. Repeat.</i></p>
