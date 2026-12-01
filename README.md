@@ -2,7 +2,7 @@
 <h3 align="center">Software Engineering student in Berlin · looking for an internship</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Still+learning,+already+shipping;A+booking+app,+a+card+game,+a+bill+splitter;Java+and+C%2B%2B+for+class,+React+for+the+web&center=true&width=560&height=45" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Build+things+that+feel+obvious+once+they+exist;Quiet+software,+doing+a+real+job;Start+small.+Then+make+it+matter&center=true&width=680&height=45" alt="Typing intro">
 </p>
 
 ---
